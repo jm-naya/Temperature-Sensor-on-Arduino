@@ -1,2 +1,3 @@
-# Temperature-Sensor-on-Arduiino
-This Arduino code reads LM35 temp sensor, converts to Celsius, and controls pins 2-4 based on temp. Uses baseline 20°C. Simple setup with serial communication.
+# Temperature Sensor on Arduino
+
+Arduino code that reads an LM35 temperature sensor, converts the reading to Celsius and switches pins 2–4 based on the temperature, using a baseline of 20 °C. Readings are printed over serial.
